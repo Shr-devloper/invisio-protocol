@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "sectors": [
+    { "id": "tech", "name": "Technology & software", "growthOutlook": "up", "demandIndex": 0.9 },
+    { "id": "health", "name": "Healthcare", "growthOutlook": "up", "demandIndex": 0.85 },
+    { "id": "green", "name": "Energy & sustainability", "growthOutlook": "up", "demandIndex": 0.8 },
+    { "id": "logistics", "name": "Logistics & supply chain", "growthOutlook": "flat", "demandIndex": 0.65 },
+    { "id": "finance", "name": "Financial services", "growthOutlook": "flat", "demandIndex": 0.72 },
+    { "id": "edu", "name": "Education", "growthOutlook": "flat", "demandIndex": 0.68 },
+    { "id": "retail", "name": "Retail", "growthOutlook": "down", "demandIndex": 0.5 },
+    { "id": "mfg", "name": "Manufacturing", "growthOutlook": "flat", "demandIndex": 0.58 },
+    { "id": "creative", "name": "Creative & media", "growthOutlook": "up", "demandIndex": 0.75 }
+  ]
+}

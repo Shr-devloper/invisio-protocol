@@ -1,0 +1,3953 @@
+{
+  "version": 2,
+  "schema": "unified_country_intelligence",
+  "generatedAt": "2026-04-26T09:44:59.488Z",
+  "registry": [
+    "WB_MPO_NYGDPMKTPCD.csv",
+    "WB_MPO_NECONGOVTKN.csv",
+    "WB_WDI_NE_CON_PCAP_PP_KD.csv",
+    "WB_WDI_PA_NUS_GDP_PLI.csv",
+    "WB_WDI_PA_NUS_PRVT_PLI.csv",
+    "GlobalFindexDatabase2025.csv"
+  ],
+  "countries": {
+    "United States": {
+      "iso2": "US",
+      "iso3": "USA",
+      "country_name": "United States",
+      "population_survey": 275987833,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 49464.27,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": 1.94,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 49464.27,
+        "consumption_year": 2022,
+        "consumption_growth_yoy_pct": 1.94,
+        "gdp_price_level_index": 100,
+        "private_consumption_price_level_index": 100
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 97.8,
+        "financial_inclusion": 97,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "United Kingdom": {
+      "iso2": "GB",
+      "iso3": "GBR",
+      "country_name": "United Kingdom",
+      "population_survey": 56450851,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 28620.78,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": -1,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 28620.78,
+        "consumption_year": 2023,
+        "consumption_growth_yoy_pct": -1,
+        "gdp_price_level_index": 84.885,
+        "private_consumption_price_level_index": 87.261
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 96.2,
+        "financial_inclusion": 99.3,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Germany": {
+      "iso2": "DE",
+      "iso3": "DEU",
+      "country_name": "Germany",
+      "population_survey": 71691113,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 29779.76,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": -0.85,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 29779.76,
+        "consumption_year": 2023,
+        "consumption_growth_yoy_pct": -0.85,
+        "gdp_price_level_index": 75.86,
+        "private_consumption_price_level_index": 75.934
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 95.1,
+        "financial_inclusion": 98.3,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "India": {
+      "iso2": "IN",
+      "iso3": "IND",
+      "country_name": "India",
+      "population_survey": 1077731602,
+      "economic": {
+        "gdp_per_capita": 4608,
+        "gdp_ppp": 6191.77,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 4966445.52,
+        "gdp_year": 2027,
+        "growth_rate": 6.66,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 6191.77,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.24,
+        "gdp_price_level_index": 24.146,
+        "private_consumption_price_level_index": 23.526
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 20430634.52,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 45.7,
+        "financial_inclusion": 89,
+        "financial_services_digital": 31.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Brazil": {
+      "iso2": "BR",
+      "iso3": "BRA",
+      "country_name": "Brazil",
+      "population_survey": 169047814,
+      "economic": {
+        "gdp_per_capita": 14353,
+        "gdp_ppp": 12033.56,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 2426384.5,
+        "gdp_year": 2027,
+        "growth_rate": -1.4,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 12033.56,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.68,
+        "gdp_price_level_index": 46.156,
+        "private_consumption_price_level_index": 46.846
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 247395.72,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.5,
+        "financial_inclusion": 86.4,
+        "financial_services_digital": 70.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Mexico": {
+      "iso2": "MX",
+      "iso3": "MEX",
+      "country_name": "Mexico",
+      "population_survey": 97411242,
+      "economic": {
+        "gdp_per_capita": 20174,
+        "gdp_ppp": 13970.35,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1965215.2,
+        "gdp_year": 2027,
+        "growth_rate": 1.57,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 13970.35,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 1.93,
+        "gdp_price_level_index": 54.174,
+        "private_consumption_price_level_index": 59.008
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 2878311.65,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 77.5,
+        "financial_inclusion": 53,
+        "financial_services_digital": 34.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Nigeria": {
+      "iso2": "NG",
+      "iso3": "NGA",
+      "country_name": "Nigeria",
+      "population_survey": 133329232,
+      "economic": {
+        "gdp_per_capita": 3860,
+        "gdp_ppp": null,
+        "gdp_ppp_note": null,
+        "gdp_market_millions_usd": 514588.02,
+        "gdp_year": 2022,
+        "growth_rate": 9.45,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": null,
+        "consumption_year": null,
+        "consumption_growth_yoy_pct": null,
+        "gdp_price_level_index": 11.931,
+        "private_consumption_price_level_index": 17.967
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 37.7,
+        "financial_inclusion": 63.3,
+        "financial_services_digital": 53.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": null,
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Kenya": {
+      "iso2": "KE",
+      "iso3": "KEN",
+      "country_name": "Kenya",
+      "population_survey": 34616135,
+      "economic": {
+        "gdp_per_capita": 4920,
+        "gdp_ppp": 4462.01,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 170314.65,
+        "gdp_year": 2027,
+        "growth_rate": 12.78,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 4462.01,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.85,
+        "gdp_price_level_index": 32.095,
+        "private_consumption_price_level_index": 32.926
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 1508367.91,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 60.5,
+        "financial_inclusion": 90.1,
+        "financial_services_digital": 89.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Uganda": {
+      "iso2": "UG",
+      "iso3": "UGA",
+      "country_name": "Uganda",
+      "population_survey": 27277834,
+      "economic": {
+        "gdp_per_capita": 2756,
+        "gdp_ppp": 1772.05,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 75187.49,
+        "gdp_year": 2027,
+        "growth_rate": 20.29,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 1772.05,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": -1.93,
+        "gdp_price_level_index": 32.931,
+        "private_consumption_price_level_index": 35.086
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 17841836.65,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 38.2,
+        "financial_inclusion": 72.8,
+        "financial_services_digital": 69.5,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.333,
+        "sector_strength": 0.873,
+        "agriculture_emphasis": 0.333
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Ghana": {
+      "iso2": "GH",
+      "iso3": "GHA",
+      "country_name": "Ghana",
+      "population_survey": 21563813,
+      "economic": {
+        "gdp_per_capita": 4526,
+        "gdp_ppp": 5151.05,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 97589.31,
+        "gdp_year": 2027,
+        "growth_rate": 8.5,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5151.05,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 2.53,
+        "gdp_price_level_index": 29.81,
+        "private_consumption_price_level_index": 33.244
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 15640.06,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 54.8,
+        "financial_inclusion": 81.2,
+        "financial_services_digital": 79.3,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "South Africa": {
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "country_name": "South Africa",
+      "population_survey": 46723498,
+      "economic": {
+        "gdp_per_capita": 9606,
+        "gdp_ppp": 8277.22,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 448807.46,
+        "gdp_year": 2027,
+        "growth_rate": 2.62,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8277.22,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": -0.27,
+        "gdp_price_level_index": 40.548,
+        "private_consumption_price_level_index": 42.021
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 928933.47,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 68.3,
+        "financial_inclusion": 81.1,
+        "financial_services_digital": 67.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Egypt": {
+      "iso2": "EG",
+      "iso3": "EGY",
+      "country_name": "Egypt",
+      "population_survey": 77385958,
+      "economic": {
+        "gdp_per_capita": 6161,
+        "gdp_ppp": 13256.36,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 476747.72,
+        "gdp_year": 2022,
+        "growth_rate": 12.26,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 13256.36,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.17,
+        "gdp_price_level_index": 17.484,
+        "private_consumption_price_level_index": 19.454
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 591391.56,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 54.9,
+        "financial_inclusion": 43.1,
+        "financial_services_digital": 28.2,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Pakistan": {
+      "iso2": "PK",
+      "iso3": "PAK",
+      "country_name": "Pakistan",
+      "population_survey": 155833628,
+      "economic": {
+        "gdp_per_capita": 2855,
+        "gdp_ppp": 5051.39,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 444841.08,
+        "gdp_year": 2027,
+        "growth_rate": 7.73,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5051.39,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.45,
+        "gdp_price_level_index": 23.652,
+        "private_consumption_price_level_index": 22.911
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 3936615.75,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 35.7,
+        "financial_inclusion": 27.3,
+        "financial_services_digital": 19.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.4,
+        "sector_strength": 0.847,
+        "agriculture_emphasis": 0.4
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Bangladesh": {
+      "iso2": "BD",
+      "iso3": "BGD",
+      "country_name": "Bangladesh",
+      "population_survey": 122837439,
+      "economic": {
+        "gdp_per_capita": 4467,
+        "gdp_ppp": 5562.77,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 548764.47,
+        "gdp_year": 2027,
+        "growth_rate": 7.03,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5562.77,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.71,
+        "gdp_price_level_index": 26.884,
+        "private_consumption_price_level_index": 29.684
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 2513169.62,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 43.6,
+        "financial_inclusion": 43.3,
+        "financial_services_digital": 22.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.5,
+        "sector_strength": 0.809,
+        "agriculture_emphasis": 0.5
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Indonesia": {
+      "iso2": "ID",
+      "iso3": "IDN",
+      "country_name": "Indonesia",
+      "population_survey": 211076339,
+      "economic": {
+        "gdp_per_capita": 7325,
+        "gdp_ppp": 7203.67,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1546186.91,
+        "gdp_year": 2027,
+        "growth_rate": -1.03,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7203.67,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.26,
+        "gdp_price_level_index": 29.945,
+        "private_consumption_price_level_index": 32.197
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 946772369.32,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 70.5,
+        "financial_inclusion": 56.3,
+        "financial_services_digital": 37.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Philippines": {
+      "iso2": "PH",
+      "iso3": "PHL",
+      "country_name": "Philippines",
+      "population_survey": 82023644,
+      "economic": {
+        "gdp_per_capita": 7389,
+        "gdp_ppp": 7284.24,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 606060.49,
+        "gdp_year": 2027,
+        "growth_rate": 6.87,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7284.24,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4,
+        "gdp_price_level_index": 33.787,
+        "private_consumption_price_level_index": 36.207
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 3941618.48,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 70.7,
+        "financial_inclusion": 50.2,
+        "financial_services_digital": 32.7,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Vietnam": {
+      "iso2": "VN",
+      "iso3": "VNM",
+      "country_name": "Vietnam",
+      "population_survey": 76663207,
+      "economic": {
+        "gdp_per_capita": 8048,
+        "gdp_ppp": 7396.25,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 616970.37,
+        "gdp_year": 2027,
+        "growth_rate": 10.14,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7396.25,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.03,
+        "gdp_price_level_index": 28.789,
+        "private_consumption_price_level_index": 29.633
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 635292732.69,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.9,
+        "financial_inclusion": 70.6,
+        "financial_services_digital": 62.7,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.333,
+        "sector_strength": 0.873,
+        "agriculture_emphasis": 0.333
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Colombia": {
+      "iso2": "CO",
+      "iso3": "COL",
+      "country_name": "Colombia",
+      "population_survey": 41544122,
+      "economic": {
+        "gdp_per_capita": 11433,
+        "gdp_ppp": 11976.58,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 474987.63,
+        "gdp_year": 2027,
+        "growth_rate": 5.47,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 11976.58,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 0.51,
+        "gdp_price_level_index": 35.434,
+        "private_consumption_price_level_index": 37.851
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 160145167.5,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 80.7,
+        "financial_inclusion": 57.1,
+        "financial_services_digital": 46,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Peru": {
+      "iso2": "PE",
+      "iso3": "PER",
+      "country_name": "Peru",
+      "population_survey": 25601447,
+      "economic": {
+        "gdp_per_capita": 13850,
+        "gdp_ppp": 8676.04,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 354592.26,
+        "gdp_year": 2027,
+        "growth_rate": 7.06,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8676.04,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 1.65,
+        "gdp_price_level_index": 47.479,
+        "private_consumption_price_level_index": 51.924
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 89542.28,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 78.1,
+        "financial_inclusion": 59.3,
+        "financial_services_digital": 47.9,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Türkiye": {
+      "iso2": "TR",
+      "iso3": "TUR",
+      "country_name": "Türkiye",
+      "population_survey": 66691005,
+      "economic": {
+        "gdp_per_capita": 23821,
+        "gdp_ppp": 19700.55,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1588675.17,
+        "gdp_year": 2027,
+        "growth_rate": 13.49,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 19700.55,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.09,
+        "gdp_price_level_index": 35.221,
+        "private_consumption_price_level_index": 38.26
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 308643.24,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.5,
+        "financial_inclusion": 81.6,
+        "financial_services_digital": 64.6,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Jordan": {
+      "iso2": "JO",
+      "iso3": "JOR",
+      "country_name": "Jordan",
+      "population_survey": 7867178,
+      "economic": {
+        "gdp_per_capita": 7857,
+        "gdp_ppp": 6806.63,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 61815.23,
+        "gdp_year": 2027,
+        "growth_rate": 5.43,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 6806.63,
+        "consumption_year": 2021,
+        "consumption_growth_yoy_pct": null,
+        "gdp_price_level_index": 42.675,
+        "private_consumption_price_level_index": 45.24
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 89.3,
+        "financial_inclusion": 46.5,
+        "financial_services_digital": 29.5,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Ethiopia": {
+      "iso2": "ET",
+      "iso3": "ETH",
+      "country_name": "Ethiopia",
+      "population_survey": 78031387,
+      "economic": {
+        "gdp_per_capita": 2045,
+        "gdp_ppp": 2202.99,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 159598.26,
+        "gdp_year": 2027,
+        "growth_rate": -12.8,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 2202.99,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 7.29,
+        "gdp_price_level_index": 34.49,
+        "private_consumption_price_level_index": 31.123
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 282404.76,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 13.8,
+        "financial_inclusion": 48.8,
+        "financial_services_digital": 16.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Tanzania": {
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "country_name": "Tanzania",
+      "population_survey": 38155970,
+      "economic": {
+        "gdp_per_capita": 2573,
+        "gdp_ppp": 2068.37,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 98163.23,
+        "gdp_year": 2027,
+        "growth_rate": 10.66,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 2068.37,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 0.18,
+        "gdp_price_level_index": 28.116,
+        "private_consumption_price_level_index": 25.308
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 21379484.56,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 20.4,
+        "financial_inclusion": 59.8,
+        "financial_services_digital": 55,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Sri Lanka": {
+      "iso2": "LK",
+      "iso3": "LKA",
+      "country_name": "Sri Lanka",
+      "population_survey": 17109247,
+      "economic": {
+        "gdp_per_capita": 4334,
+        "gdp_ppp": 8711,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 74144.45,
+        "gdp_year": 2022,
+        "growth_rate": -16.27,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8711,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.58,
+        "gdp_price_level_index": 28.886,
+        "private_consumption_price_level_index": 28.959
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 1305216.78,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 43,
+        "financial_inclusion": 81.7,
+        "financial_services_digital": 34.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.4,
+        "sector_strength": 0.847,
+        "agriculture_emphasis": 0.4
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    }
+  },
+  "byIso2": {
+    "US": {
+      "iso2": "US",
+      "iso3": "USA",
+      "country_name": "United States",
+      "population_survey": 275987833,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 49464.27,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": 1.94,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 49464.27,
+        "consumption_year": 2022,
+        "consumption_growth_yoy_pct": 1.94,
+        "gdp_price_level_index": 100,
+        "private_consumption_price_level_index": 100
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 97.8,
+        "financial_inclusion": 97,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "GB": {
+      "iso2": "GB",
+      "iso3": "GBR",
+      "country_name": "United Kingdom",
+      "population_survey": 56450851,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 28620.78,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": -1,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 28620.78,
+        "consumption_year": 2023,
+        "consumption_growth_yoy_pct": -1,
+        "gdp_price_level_index": 84.885,
+        "private_consumption_price_level_index": 87.261
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 96.2,
+        "financial_inclusion": 99.3,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "DE": {
+      "iso2": "DE",
+      "iso3": "DEU",
+      "country_name": "Germany",
+      "population_survey": 71691113,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 29779.76,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": -0.85,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 29779.76,
+        "consumption_year": 2023,
+        "consumption_growth_yoy_pct": -0.85,
+        "gdp_price_level_index": 75.86,
+        "private_consumption_price_level_index": 75.934
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 95.1,
+        "financial_inclusion": 98.3,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "IN": {
+      "iso2": "IN",
+      "iso3": "IND",
+      "country_name": "India",
+      "population_survey": 1077731602,
+      "economic": {
+        "gdp_per_capita": 4608,
+        "gdp_ppp": 6191.77,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 4966445.52,
+        "gdp_year": 2027,
+        "growth_rate": 6.66,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 6191.77,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.24,
+        "gdp_price_level_index": 24.146,
+        "private_consumption_price_level_index": 23.526
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 20430634.52,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 45.7,
+        "financial_inclusion": 89,
+        "financial_services_digital": 31.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "BR": {
+      "iso2": "BR",
+      "iso3": "BRA",
+      "country_name": "Brazil",
+      "population_survey": 169047814,
+      "economic": {
+        "gdp_per_capita": 14353,
+        "gdp_ppp": 12033.56,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 2426384.5,
+        "gdp_year": 2027,
+        "growth_rate": -1.4,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 12033.56,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.68,
+        "gdp_price_level_index": 46.156,
+        "private_consumption_price_level_index": 46.846
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 247395.72,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.5,
+        "financial_inclusion": 86.4,
+        "financial_services_digital": 70.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "MX": {
+      "iso2": "MX",
+      "iso3": "MEX",
+      "country_name": "Mexico",
+      "population_survey": 97411242,
+      "economic": {
+        "gdp_per_capita": 20174,
+        "gdp_ppp": 13970.35,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1965215.2,
+        "gdp_year": 2027,
+        "growth_rate": 1.57,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 13970.35,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 1.93,
+        "gdp_price_level_index": 54.174,
+        "private_consumption_price_level_index": 59.008
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 2878311.65,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 77.5,
+        "financial_inclusion": 53,
+        "financial_services_digital": 34.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "NG": {
+      "iso2": "NG",
+      "iso3": "NGA",
+      "country_name": "Nigeria",
+      "population_survey": 133329232,
+      "economic": {
+        "gdp_per_capita": 3860,
+        "gdp_ppp": null,
+        "gdp_ppp_note": null,
+        "gdp_market_millions_usd": 514588.02,
+        "gdp_year": 2022,
+        "growth_rate": 9.45,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": null,
+        "consumption_year": null,
+        "consumption_growth_yoy_pct": null,
+        "gdp_price_level_index": 11.931,
+        "private_consumption_price_level_index": 17.967
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 37.7,
+        "financial_inclusion": 63.3,
+        "financial_services_digital": 53.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": null,
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "KE": {
+      "iso2": "KE",
+      "iso3": "KEN",
+      "country_name": "Kenya",
+      "population_survey": 34616135,
+      "economic": {
+        "gdp_per_capita": 4920,
+        "gdp_ppp": 4462.01,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 170314.65,
+        "gdp_year": 2027,
+        "growth_rate": 12.78,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 4462.01,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.85,
+        "gdp_price_level_index": 32.095,
+        "private_consumption_price_level_index": 32.926
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 1508367.91,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 60.5,
+        "financial_inclusion": 90.1,
+        "financial_services_digital": 89.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "UG": {
+      "iso2": "UG",
+      "iso3": "UGA",
+      "country_name": "Uganda",
+      "population_survey": 27277834,
+      "economic": {
+        "gdp_per_capita": 2756,
+        "gdp_ppp": 1772.05,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 75187.49,
+        "gdp_year": 2027,
+        "growth_rate": 20.29,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 1772.05,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": -1.93,
+        "gdp_price_level_index": 32.931,
+        "private_consumption_price_level_index": 35.086
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 17841836.65,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 38.2,
+        "financial_inclusion": 72.8,
+        "financial_services_digital": 69.5,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.333,
+        "sector_strength": 0.873,
+        "agriculture_emphasis": 0.333
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "GH": {
+      "iso2": "GH",
+      "iso3": "GHA",
+      "country_name": "Ghana",
+      "population_survey": 21563813,
+      "economic": {
+        "gdp_per_capita": 4526,
+        "gdp_ppp": 5151.05,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 97589.31,
+        "gdp_year": 2027,
+        "growth_rate": 8.5,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5151.05,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 2.53,
+        "gdp_price_level_index": 29.81,
+        "private_consumption_price_level_index": 33.244
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 15640.06,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 54.8,
+        "financial_inclusion": 81.2,
+        "financial_services_digital": 79.3,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "ZA": {
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "country_name": "South Africa",
+      "population_survey": 46723498,
+      "economic": {
+        "gdp_per_capita": 9606,
+        "gdp_ppp": 8277.22,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 448807.46,
+        "gdp_year": 2027,
+        "growth_rate": 2.62,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8277.22,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": -0.27,
+        "gdp_price_level_index": 40.548,
+        "private_consumption_price_level_index": 42.021
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 928933.47,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 68.3,
+        "financial_inclusion": 81.1,
+        "financial_services_digital": 67.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "EG": {
+      "iso2": "EG",
+      "iso3": "EGY",
+      "country_name": "Egypt",
+      "population_survey": 77385958,
+      "economic": {
+        "gdp_per_capita": 6161,
+        "gdp_ppp": 13256.36,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 476747.72,
+        "gdp_year": 2022,
+        "growth_rate": 12.26,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 13256.36,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.17,
+        "gdp_price_level_index": 17.484,
+        "private_consumption_price_level_index": 19.454
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 591391.56,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 54.9,
+        "financial_inclusion": 43.1,
+        "financial_services_digital": 28.2,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "PK": {
+      "iso2": "PK",
+      "iso3": "PAK",
+      "country_name": "Pakistan",
+      "population_survey": 155833628,
+      "economic": {
+        "gdp_per_capita": 2855,
+        "gdp_ppp": 5051.39,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 444841.08,
+        "gdp_year": 2027,
+        "growth_rate": 7.73,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5051.39,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.45,
+        "gdp_price_level_index": 23.652,
+        "private_consumption_price_level_index": 22.911
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 3936615.75,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 35.7,
+        "financial_inclusion": 27.3,
+        "financial_services_digital": 19.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.4,
+        "sector_strength": 0.847,
+        "agriculture_emphasis": 0.4
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "BD": {
+      "iso2": "BD",
+      "iso3": "BGD",
+      "country_name": "Bangladesh",
+      "population_survey": 122837439,
+      "economic": {
+        "gdp_per_capita": 4467,
+        "gdp_ppp": 5562.77,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 548764.47,
+        "gdp_year": 2027,
+        "growth_rate": 7.03,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5562.77,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.71,
+        "gdp_price_level_index": 26.884,
+        "private_consumption_price_level_index": 29.684
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 2513169.62,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 43.6,
+        "financial_inclusion": 43.3,
+        "financial_services_digital": 22.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.5,
+        "sector_strength": 0.809,
+        "agriculture_emphasis": 0.5
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "ID": {
+      "iso2": "ID",
+      "iso3": "IDN",
+      "country_name": "Indonesia",
+      "population_survey": 211076339,
+      "economic": {
+        "gdp_per_capita": 7325,
+        "gdp_ppp": 7203.67,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1546186.91,
+        "gdp_year": 2027,
+        "growth_rate": -1.03,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7203.67,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.26,
+        "gdp_price_level_index": 29.945,
+        "private_consumption_price_level_index": 32.197
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 946772369.32,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 70.5,
+        "financial_inclusion": 56.3,
+        "financial_services_digital": 37.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "PH": {
+      "iso2": "PH",
+      "iso3": "PHL",
+      "country_name": "Philippines",
+      "population_survey": 82023644,
+      "economic": {
+        "gdp_per_capita": 7389,
+        "gdp_ppp": 7284.24,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 606060.49,
+        "gdp_year": 2027,
+        "growth_rate": 6.87,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7284.24,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4,
+        "gdp_price_level_index": 33.787,
+        "private_consumption_price_level_index": 36.207
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 3941618.48,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 70.7,
+        "financial_inclusion": 50.2,
+        "financial_services_digital": 32.7,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "VN": {
+      "iso2": "VN",
+      "iso3": "VNM",
+      "country_name": "Vietnam",
+      "population_survey": 76663207,
+      "economic": {
+        "gdp_per_capita": 8048,
+        "gdp_ppp": 7396.25,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 616970.37,
+        "gdp_year": 2027,
+        "growth_rate": 10.14,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7396.25,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.03,
+        "gdp_price_level_index": 28.789,
+        "private_consumption_price_level_index": 29.633
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 635292732.69,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.9,
+        "financial_inclusion": 70.6,
+        "financial_services_digital": 62.7,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.333,
+        "sector_strength": 0.873,
+        "agriculture_emphasis": 0.333
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "CO": {
+      "iso2": "CO",
+      "iso3": "COL",
+      "country_name": "Colombia",
+      "population_survey": 41544122,
+      "economic": {
+        "gdp_per_capita": 11433,
+        "gdp_ppp": 11976.58,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 474987.63,
+        "gdp_year": 2027,
+        "growth_rate": 5.47,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 11976.58,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 0.51,
+        "gdp_price_level_index": 35.434,
+        "private_consumption_price_level_index": 37.851
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 160145167.5,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 80.7,
+        "financial_inclusion": 57.1,
+        "financial_services_digital": 46,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "PE": {
+      "iso2": "PE",
+      "iso3": "PER",
+      "country_name": "Peru",
+      "population_survey": 25601447,
+      "economic": {
+        "gdp_per_capita": 13850,
+        "gdp_ppp": 8676.04,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 354592.26,
+        "gdp_year": 2027,
+        "growth_rate": 7.06,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8676.04,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 1.65,
+        "gdp_price_level_index": 47.479,
+        "private_consumption_price_level_index": 51.924
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 89542.28,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 78.1,
+        "financial_inclusion": 59.3,
+        "financial_services_digital": 47.9,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "TR": {
+      "iso2": "TR",
+      "iso3": "TUR",
+      "country_name": "Türkiye",
+      "population_survey": 66691005,
+      "economic": {
+        "gdp_per_capita": 23821,
+        "gdp_ppp": 19700.55,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1588675.17,
+        "gdp_year": 2027,
+        "growth_rate": 13.49,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 19700.55,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.09,
+        "gdp_price_level_index": 35.221,
+        "private_consumption_price_level_index": 38.26
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 308643.24,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.5,
+        "financial_inclusion": 81.6,
+        "financial_services_digital": 64.6,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "JO": {
+      "iso2": "JO",
+      "iso3": "JOR",
+      "country_name": "Jordan",
+      "population_survey": 7867178,
+      "economic": {
+        "gdp_per_capita": 7857,
+        "gdp_ppp": 6806.63,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 61815.23,
+        "gdp_year": 2027,
+        "growth_rate": 5.43,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 6806.63,
+        "consumption_year": 2021,
+        "consumption_growth_yoy_pct": null,
+        "gdp_price_level_index": 42.675,
+        "private_consumption_price_level_index": 45.24
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 89.3,
+        "financial_inclusion": 46.5,
+        "financial_services_digital": 29.5,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "ET": {
+      "iso2": "ET",
+      "iso3": "ETH",
+      "country_name": "Ethiopia",
+      "population_survey": 78031387,
+      "economic": {
+        "gdp_per_capita": 2045,
+        "gdp_ppp": 2202.99,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 159598.26,
+        "gdp_year": 2027,
+        "growth_rate": -12.8,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 2202.99,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 7.29,
+        "gdp_price_level_index": 34.49,
+        "private_consumption_price_level_index": 31.123
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 282404.76,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 13.8,
+        "financial_inclusion": 48.8,
+        "financial_services_digital": 16.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "TZ": {
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "country_name": "Tanzania",
+      "population_survey": 38155970,
+      "economic": {
+        "gdp_per_capita": 2573,
+        "gdp_ppp": 2068.37,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 98163.23,
+        "gdp_year": 2027,
+        "growth_rate": 10.66,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 2068.37,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 0.18,
+        "gdp_price_level_index": 28.116,
+        "private_consumption_price_level_index": 25.308
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 21379484.56,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 20.4,
+        "financial_inclusion": 59.8,
+        "financial_services_digital": 55,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "LK": {
+      "iso2": "LK",
+      "iso3": "LKA",
+      "country_name": "Sri Lanka",
+      "population_survey": 17109247,
+      "economic": {
+        "gdp_per_capita": 4334,
+        "gdp_ppp": 8711,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 74144.45,
+        "gdp_year": 2022,
+        "growth_rate": -16.27,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8711,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.58,
+        "gdp_price_level_index": 28.886,
+        "private_consumption_price_level_index": 28.959
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 1305216.78,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 43,
+        "financial_inclusion": 81.7,
+        "financial_services_digital": 34.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.4,
+        "sector_strength": 0.847,
+        "agriculture_emphasis": 0.4
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    }
+  },
+  "byCountryName": {
+    "United States": {
+      "iso2": "US",
+      "iso3": "USA",
+      "country_name": "United States",
+      "population_survey": 275987833,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 49464.27,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": 1.94,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 49464.27,
+        "consumption_year": 2022,
+        "consumption_growth_yoy_pct": 1.94,
+        "gdp_price_level_index": 100,
+        "private_consumption_price_level_index": 100
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 97.8,
+        "financial_inclusion": 97,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "United Kingdom": {
+      "iso2": "GB",
+      "iso3": "GBR",
+      "country_name": "United Kingdom",
+      "population_survey": 56450851,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 28620.78,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": -1,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 28620.78,
+        "consumption_year": 2023,
+        "consumption_growth_yoy_pct": -1,
+        "gdp_price_level_index": 84.885,
+        "private_consumption_price_level_index": 87.261
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 96.2,
+        "financial_inclusion": 99.3,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Germany": {
+      "iso2": "DE",
+      "iso3": "DEU",
+      "country_name": "Germany",
+      "population_survey": 71691113,
+      "economic": {
+        "gdp_per_capita": null,
+        "gdp_ppp": 29779.76,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": null,
+        "gdp_year": null,
+        "growth_rate": -0.85,
+        "growth_rate_source": "consumption_yoy",
+        "consumption_per_capita": 29779.76,
+        "consumption_year": 2023,
+        "consumption_growth_yoy_pct": -0.85,
+        "gdp_price_level_index": 75.86,
+        "private_consumption_price_level_index": 75.934
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 95.1,
+        "financial_inclusion": 98.3,
+        "financial_services_digital": null,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": null,
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "India": {
+      "iso2": "IN",
+      "iso3": "IND",
+      "country_name": "India",
+      "population_survey": 1077731602,
+      "economic": {
+        "gdp_per_capita": 4608,
+        "gdp_ppp": 6191.77,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 4966445.52,
+        "gdp_year": 2027,
+        "growth_rate": 6.66,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 6191.77,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.24,
+        "gdp_price_level_index": 24.146,
+        "private_consumption_price_level_index": 23.526
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 20430634.52,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 45.7,
+        "financial_inclusion": 89,
+        "financial_services_digital": 31.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Brazil": {
+      "iso2": "BR",
+      "iso3": "BRA",
+      "country_name": "Brazil",
+      "population_survey": 169047814,
+      "economic": {
+        "gdp_per_capita": 14353,
+        "gdp_ppp": 12033.56,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 2426384.5,
+        "gdp_year": 2027,
+        "growth_rate": -1.4,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 12033.56,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.68,
+        "gdp_price_level_index": 46.156,
+        "private_consumption_price_level_index": 46.846
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 247395.72,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.5,
+        "financial_inclusion": 86.4,
+        "financial_services_digital": 70.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Mexico": {
+      "iso2": "MX",
+      "iso3": "MEX",
+      "country_name": "Mexico",
+      "population_survey": 97411242,
+      "economic": {
+        "gdp_per_capita": 20174,
+        "gdp_ppp": 13970.35,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1965215.2,
+        "gdp_year": 2027,
+        "growth_rate": 1.57,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 13970.35,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 1.93,
+        "gdp_price_level_index": 54.174,
+        "private_consumption_price_level_index": 59.008
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 2878311.65,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 77.5,
+        "financial_inclusion": 53,
+        "financial_services_digital": 34.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Nigeria": {
+      "iso2": "NG",
+      "iso3": "NGA",
+      "country_name": "Nigeria",
+      "population_survey": 133329232,
+      "economic": {
+        "gdp_per_capita": 3860,
+        "gdp_ppp": null,
+        "gdp_ppp_note": null,
+        "gdp_market_millions_usd": 514588.02,
+        "gdp_year": 2022,
+        "growth_rate": 9.45,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": null,
+        "consumption_year": null,
+        "consumption_growth_yoy_pct": null,
+        "gdp_price_level_index": 11.931,
+        "private_consumption_price_level_index": 17.967
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 37.7,
+        "financial_inclusion": 63.3,
+        "financial_services_digital": 53.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": null,
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Kenya": {
+      "iso2": "KE",
+      "iso3": "KEN",
+      "country_name": "Kenya",
+      "population_survey": 34616135,
+      "economic": {
+        "gdp_per_capita": 4920,
+        "gdp_ppp": 4462.01,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 170314.65,
+        "gdp_year": 2027,
+        "growth_rate": 12.78,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 4462.01,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.85,
+        "gdp_price_level_index": 32.095,
+        "private_consumption_price_level_index": 32.926
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 1508367.91,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 60.5,
+        "financial_inclusion": 90.1,
+        "financial_services_digital": 89.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Uganda": {
+      "iso2": "UG",
+      "iso3": "UGA",
+      "country_name": "Uganda",
+      "population_survey": 27277834,
+      "economic": {
+        "gdp_per_capita": 2756,
+        "gdp_ppp": 1772.05,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 75187.49,
+        "gdp_year": 2027,
+        "growth_rate": 20.29,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 1772.05,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": -1.93,
+        "gdp_price_level_index": 32.931,
+        "private_consumption_price_level_index": 35.086
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 17841836.65,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 38.2,
+        "financial_inclusion": 72.8,
+        "financial_services_digital": 69.5,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.333,
+        "sector_strength": 0.873,
+        "agriculture_emphasis": 0.333
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Ghana": {
+      "iso2": "GH",
+      "iso3": "GHA",
+      "country_name": "Ghana",
+      "population_survey": 21563813,
+      "economic": {
+        "gdp_per_capita": 4526,
+        "gdp_ppp": 5151.05,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 97589.31,
+        "gdp_year": 2027,
+        "growth_rate": 8.5,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5151.05,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 2.53,
+        "gdp_price_level_index": 29.81,
+        "private_consumption_price_level_index": 33.244
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 15640.06,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 54.8,
+        "financial_inclusion": 81.2,
+        "financial_services_digital": 79.3,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "South Africa": {
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "country_name": "South Africa",
+      "population_survey": 46723498,
+      "economic": {
+        "gdp_per_capita": 9606,
+        "gdp_ppp": 8277.22,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 448807.46,
+        "gdp_year": 2027,
+        "growth_rate": 2.62,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8277.22,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": -0.27,
+        "gdp_price_level_index": 40.548,
+        "private_consumption_price_level_index": 42.021
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 928933.47,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 68.3,
+        "financial_inclusion": 81.1,
+        "financial_services_digital": 67.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Egypt": {
+      "iso2": "EG",
+      "iso3": "EGY",
+      "country_name": "Egypt",
+      "population_survey": 77385958,
+      "economic": {
+        "gdp_per_capita": 6161,
+        "gdp_ppp": 13256.36,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 476747.72,
+        "gdp_year": 2022,
+        "growth_rate": 12.26,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 13256.36,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.17,
+        "gdp_price_level_index": 17.484,
+        "private_consumption_price_level_index": 19.454
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 591391.56,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 54.9,
+        "financial_inclusion": 43.1,
+        "financial_services_digital": 28.2,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Pakistan": {
+      "iso2": "PK",
+      "iso3": "PAK",
+      "country_name": "Pakistan",
+      "population_survey": 155833628,
+      "economic": {
+        "gdp_per_capita": 2855,
+        "gdp_ppp": 5051.39,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 444841.08,
+        "gdp_year": 2027,
+        "growth_rate": 7.73,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5051.39,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.45,
+        "gdp_price_level_index": 23.652,
+        "private_consumption_price_level_index": 22.911
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 3936615.75,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 35.7,
+        "financial_inclusion": 27.3,
+        "financial_services_digital": 19.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.4,
+        "sector_strength": 0.847,
+        "agriculture_emphasis": 0.4
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Bangladesh": {
+      "iso2": "BD",
+      "iso3": "BGD",
+      "country_name": "Bangladesh",
+      "population_survey": 122837439,
+      "economic": {
+        "gdp_per_capita": 4467,
+        "gdp_ppp": 5562.77,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 548764.47,
+        "gdp_year": 2027,
+        "growth_rate": 7.03,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 5562.77,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.71,
+        "gdp_price_level_index": 26.884,
+        "private_consumption_price_level_index": 29.684
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 2513169.62,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 43.6,
+        "financial_inclusion": 43.3,
+        "financial_services_digital": 22.8,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.5,
+        "sector_strength": 0.809,
+        "agriculture_emphasis": 0.5
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Indonesia": {
+      "iso2": "ID",
+      "iso3": "IDN",
+      "country_name": "Indonesia",
+      "population_survey": 211076339,
+      "economic": {
+        "gdp_per_capita": 7325,
+        "gdp_ppp": 7203.67,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1546186.91,
+        "gdp_year": 2027,
+        "growth_rate": -1.03,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7203.67,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.26,
+        "gdp_price_level_index": 29.945,
+        "private_consumption_price_level_index": 32.197
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 946772369.32,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 70.5,
+        "financial_inclusion": 56.3,
+        "financial_services_digital": 37.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Philippines": {
+      "iso2": "PH",
+      "iso3": "PHL",
+      "country_name": "Philippines",
+      "population_survey": 82023644,
+      "economic": {
+        "gdp_per_capita": 7389,
+        "gdp_ppp": 7284.24,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 606060.49,
+        "gdp_year": 2027,
+        "growth_rate": 6.87,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7284.24,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4,
+        "gdp_price_level_index": 33.787,
+        "private_consumption_price_level_index": 36.207
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 3941618.48,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 70.7,
+        "financial_inclusion": 50.2,
+        "financial_services_digital": 32.7,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Vietnam": {
+      "iso2": "VN",
+      "iso3": "VNM",
+      "country_name": "Vietnam",
+      "population_survey": 76663207,
+      "economic": {
+        "gdp_per_capita": 8048,
+        "gdp_ppp": 7396.25,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 616970.37,
+        "gdp_year": 2027,
+        "growth_rate": 10.14,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 7396.25,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 6.03,
+        "gdp_price_level_index": 28.789,
+        "private_consumption_price_level_index": 29.633
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 635292732.69,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.9,
+        "financial_inclusion": 70.6,
+        "financial_services_digital": 62.7,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.333,
+        "sector_strength": 0.873,
+        "agriculture_emphasis": 0.333
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Colombia": {
+      "iso2": "CO",
+      "iso3": "COL",
+      "country_name": "Colombia",
+      "population_survey": 41544122,
+      "economic": {
+        "gdp_per_capita": 11433,
+        "gdp_ppp": 11976.58,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 474987.63,
+        "gdp_year": 2027,
+        "growth_rate": 5.47,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 11976.58,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 0.51,
+        "gdp_price_level_index": 35.434,
+        "private_consumption_price_level_index": 37.851
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 160145167.5,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 80.7,
+        "financial_inclusion": 57.1,
+        "financial_services_digital": 46,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Peru": {
+      "iso2": "PE",
+      "iso3": "PER",
+      "country_name": "Peru",
+      "population_survey": 25601447,
+      "economic": {
+        "gdp_per_capita": 13850,
+        "gdp_ppp": 8676.04,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 354592.26,
+        "gdp_year": 2027,
+        "growth_rate": 7.06,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8676.04,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 1.65,
+        "gdp_price_level_index": 47.479,
+        "private_consumption_price_level_index": 51.924
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 89542.28,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 78.1,
+        "financial_inclusion": 59.3,
+        "financial_services_digital": 47.9,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Türkiye": {
+      "iso2": "TR",
+      "iso3": "TUR",
+      "country_name": "Türkiye",
+      "population_survey": 66691005,
+      "economic": {
+        "gdp_per_capita": 23821,
+        "gdp_ppp": 19700.55,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 1588675.17,
+        "gdp_year": 2027,
+        "growth_rate": 13.49,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 19700.55,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.09,
+        "gdp_price_level_index": 35.221,
+        "private_consumption_price_level_index": 38.26
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 308643.24,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 87.5,
+        "financial_inclusion": 81.6,
+        "financial_services_digital": 64.6,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.167,
+        "sector_strength": 0.936,
+        "agriculture_emphasis": 0.167
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Jordan": {
+      "iso2": "JO",
+      "iso3": "JOR",
+      "country_name": "Jordan",
+      "population_survey": 7867178,
+      "economic": {
+        "gdp_per_capita": 7857,
+        "gdp_ppp": 6806.63,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 61815.23,
+        "gdp_year": 2027,
+        "growth_rate": 5.43,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 6806.63,
+        "consumption_year": 2021,
+        "consumption_growth_yoy_pct": null,
+        "gdp_price_level_index": 42.675,
+        "private_consumption_price_level_index": 45.24
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": null,
+        "gov_consumption_year": null,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 89.3,
+        "financial_inclusion": 46.5,
+        "financial_services_digital": 29.5,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0,
+        "sector_strength": 1,
+        "agriculture_emphasis": 0
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": null,
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Ethiopia": {
+      "iso2": "ET",
+      "iso3": "ETH",
+      "country_name": "Ethiopia",
+      "population_survey": 78031387,
+      "economic": {
+        "gdp_per_capita": 2045,
+        "gdp_ppp": 2202.99,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 159598.26,
+        "gdp_year": 2027,
+        "growth_rate": -12.8,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 2202.99,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 7.29,
+        "gdp_price_level_index": 34.49,
+        "private_consumption_price_level_index": 31.123
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 282404.76,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 13.8,
+        "financial_inclusion": 48.8,
+        "financial_services_digital": 16.1,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.25,
+        "sector_strength": 0.904,
+        "agriculture_emphasis": 0.25
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Tanzania": {
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "country_name": "Tanzania",
+      "population_survey": 38155970,
+      "economic": {
+        "gdp_per_capita": 2573,
+        "gdp_ppp": 2068.37,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 98163.23,
+        "gdp_year": 2027,
+        "growth_rate": 10.66,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 2068.37,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 0.18,
+        "gdp_price_level_index": 28.116,
+        "private_consumption_price_level_index": 25.308
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 21379484.56,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 20.4,
+        "financial_inclusion": 59.8,
+        "financial_services_digital": 55,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.2,
+        "sector_strength": 0.924,
+        "agriculture_emphasis": 0.2
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    },
+    "Sri Lanka": {
+      "iso2": "LK",
+      "iso3": "LKA",
+      "country_name": "Sri Lanka",
+      "population_survey": 17109247,
+      "economic": {
+        "gdp_per_capita": 4334,
+        "gdp_ppp": 8711,
+        "gdp_ppp_note": "Household consumption PPP per capita as prosperity proxy (WDI)",
+        "gdp_market_millions_usd": 74144.45,
+        "gdp_year": 2022,
+        "growth_rate": -16.27,
+        "growth_rate_source": "gdp_yoy",
+        "consumption_per_capita": 8711,
+        "consumption_year": 2024,
+        "consumption_growth_yoy_pct": 4.58,
+        "gdp_price_level_index": 28.886,
+        "private_consumption_price_level_index": 28.959
+      },
+      "government": {
+        "gov_consumption_volume_millions_lcu": 1305216.78,
+        "gov_consumption_year": 2027,
+        "gov_expenditure_note": "Volume in national currency (millions); cross-country comparison requires deflators."
+      },
+      "digital": {
+        "internet_access": 43,
+        "financial_inclusion": 81.7,
+        "financial_services_digital": 34.4,
+        "findex_year": 2024
+      },
+      "sector": {
+        "agriculture_share": 0.4,
+        "sector_strength": 0.847,
+        "agriculture_emphasis": 0.4
+      },
+      "meta": {
+        "data_sources": [
+          "World Bank Macro Poverty Outlook (Data360)",
+          "World Bank WDI (Data360)",
+          "World Bank WDI — price level (Data360)",
+          "World Bank WDI — private PLI (Data360)",
+          "World Bank MPO — government consumption volume (Data360)",
+          "World Bank Global Findex",
+          "INVISIO country profile — sector emphasis proxy"
+        ],
+        "data_sources_detail": {
+          "gdp": "World Bank",
+          "consumption": "World Bank",
+          "findex": "Global Findex",
+          "government": "World Bank",
+          "sector_proxy": "INVISIO key_sectors",
+          "excel": null
+        }
+      }
+    }
+  },
+  "validationWarnings": []
+}

@@ -1,0 +1,13 @@
+# Optional. Only use if Docker is installed. Otherwise use MongoDB Atlas or a local mongod.
+services:
+  mongodb:
+    image: mongo:7
+    container_name: invisio-mongo
+    ports:
+      - '27017:27017'
+    volumes:
+      - invisio_mongo_data:/data/db
+    restart: unless-stopped
+
+volumes:
+  invisio_mongo_data: {}

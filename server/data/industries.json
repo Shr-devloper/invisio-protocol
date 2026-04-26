@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "industries": [
+    {
+      "id": "tech",
+      "name": "Technology & software",
+      "linkedSectorIds": [
+        "tech",
+        "digital_services",
+        "bpo"
+      ],
+      "skillCategories": [
+        "digital",
+        "business",
+        "communication"
+      ],
+      "baseHiringIndex": 0.88,
+      "trend": "up"
+    },
+    {
+      "id": "construction",
+      "name": "Construction & built environment",
+      "linkedSectorIds": [
+        "mfg",
+        "green",
+        "construction"
+      ],
+      "skillCategories": [
+        "craft",
+        "operations",
+        "business"
+      ],
+      "baseHiringIndex": 0.65,
+      "trend": "up"
+    },
+    {
+      "id": "retail",
+      "name": "Retail & commerce",
+      "linkedSectorIds": [
+        "retail",
+        "logistics"
+      ],
+      "skillCategories": [
+        "operations",
+        "admin",
+        "communication",
+        "care"
+      ],
+      "baseHiringIndex": 0.55,
+      "trend": "flat"
+    },
+    {
+      "id": "digital_services",
+      "name": "Digital & platform work",
+      "linkedSectorIds": [
+        "tech",
+        "creative"
+      ],
+      "skillCategories": [
+        "digital",
+        "communication",
+        "creative",
+        "business"
+      ],
+      "baseHiringIndex": 0.8,
+      "trend": "up"
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture & agro-processing",
+      "linkedSectorIds": [
+        "mfg",
+        "logistics"
+      ],
+      "skillCategories": [
+        "craft",
+        "operations",
+        "care"
+      ],
+      "baseHiringIndex": 0.6,
+      "trend": "flat"
+    },
+    {
+      "id": "health",
+      "name": "Healthcare",
+      "linkedSectorIds": [
+        "health"
+      ],
+      "skillCategories": [
+        "care",
+        "communication",
+        "operations",
+        "digital"
+      ],
+      "baseHiringIndex": 0.82,
+      "trend": "up"
+    },
+    {
+      "id": "logistics",
+      "name": "Logistics & mobility",
+      "linkedSectorIds": [
+        "logistics",
+        "mfg"
+      ],
+      "skillCategories": [
+        "operations",
+        "craft",
+        "communication"
+      ],
+      "baseHiringIndex": 0.62,
+      "trend": "up"
+    },
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing",
+      "linkedSectorIds": [
+        "mfg"
+      ],
+      "skillCategories": [
+        "craft",
+        "operations",
+        "digital",
+        "manufacturing"
+      ],
+      "baseHiringIndex": 0.58,
+      "trend": "flat"
+    }
+  ],
+  "skillCategoryToIndustryBoost": {
+    "digital": {
+      "tech": 1,
+      "digital_services": 0.9,
+      "logistics": 0.2
+    },
+    "care": {
+      "health": 1,
+      "retail": 0.2,
+      "agriculture": 0.3
+    },
+    "craft": {
+      "construction": 0.8,
+      "manufacturing": 0.7,
+      "logistics": 0.3
+    },
+    "operations": {
+      "logistics": 0.6,
+      "retail": 0.5,
+      "manufacturing": 0.5,
+      "health": 0.3
+    },
+    "business": {
+      "tech": 0.5,
+      "digital_services": 0.5,
+      "retail": 0.4
+    },
+    "communication": {
+      "retail": 0.3,
+      "health": 0.4,
+      "tech": 0.4,
+      "digital_services": 0.4
+    },
+    "admin": {
+      "retail": 0.3,
+      "logistics": 0.3,
+      "manufacturing": 0.2
+    },
+    "creative": {
+      "digital_services": 0.6,
+      "retail": 0.1
+    },
+    "manufacturing": {
+      "manufacturing": 1,
+      "agriculture": 0.2,
+      "logistics": 0.25
+    }
+  }
+}

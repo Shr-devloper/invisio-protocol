@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "disclaimer": "Illustrative directory-style entries for filtering demos—not endorsements. Replace with your licensed registry or API.",
+  "companies": [
+    { "id": "ex_in_repair_1", "company_name": "Neighborhood electronics repair network (SME pattern)", "country": "IN", "sector": "electronics", "industry_tags": ["tech", "construction"], "hiring_type": "informal" },
+    { "id": "ex_in_bpo_1", "company_name": "IT-enabled services SME cluster (example)", "country": "IN", "sector": "digital_services", "industry_tags": ["tech", "digital_services", "bpo"], "hiring_type": "formal" },
+    { "id": "ex_ng_sme_1", "company_name": "Lagos area SME hiring pool (aggregated pattern)", "country": "NG", "sector": "logistics", "industry_tags": ["logistics", "retail"], "hiring_type": "mix" },
+    { "id": "ex_ke_gig_1", "company_name": "Nairobi platform logistics partners (gig pattern)", "country": "KE", "sector": "logistics", "industry_tags": ["logistics", "agriculture"], "hiring_type": "gig" },
+    { "id": "ex_us_tech_1", "company_name": "Regional tech services contractors (SME pattern)", "country": "US", "sector": "tech", "industry_tags": ["tech", "digital_services"], "hiring_type": "formal" },
+    { "id": "ex_gh_craft_1", "company_name": "Accra craft & workshop corridor (SME pattern)", "country": "GH", "sector": "construction", "industry_tags": ["construction", "mfg", "mfg"], "hiring_type": "informal" },
+    { "id": "ex_ph_bpo_1", "company_name": "Cebu/Metro BPO & KPO services cluster (example)", "country": "PH", "sector": "bpo", "industry_tags": ["tech", "bpo", "digital_services"], "hiring_type": "formal" },
+    { "id": "ex_br_sme_1", "company_name": "Southeast SME industrial services (example pattern)", "country": "BR", "sector": "mfg", "industry_tags": ["mfg", "logistics", "mfg"], "hiring_type": "mix" }
+  ]
+}

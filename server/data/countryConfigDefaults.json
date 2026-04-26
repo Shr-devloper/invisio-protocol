@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "labels": {
+    "demand": { "high": "High demand", "medium": "Steady demand", "low": "Niche" },
+    "growth": { "up": "Growing sector", "flat": "Stable", "down": "Contracting" }
+  }
+}

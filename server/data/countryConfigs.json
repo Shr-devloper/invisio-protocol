@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "defaults": {
+    "language": "en",
+    "fallback_language": "en",
+    "voice_locale": "en-US"
+  },
+  "byCountryName": {
+    "India": { "language": "hi", "fallback_language": "en", "voice_locale": "hi-IN" },
+    "Nigeria": { "language": "en", "voice_locale": "en-NG" },
+    "Brazil": { "language": "pt", "voice_locale": "pt-BR" },
+    "Mexico": { "language": "es", "voice_locale": "es-MX" }
+  },
+  "byCountryId": {
+    "IN": { "language": "hi", "fallback_language": "en", "voice_locale": "hi-IN" },
+    "NG": { "language": "en", "voice_locale": "en-NG" },
+    "BR": { "language": "pt", "voice_locale": "pt-BR" },
+    "MX": { "language": "es", "voice_locale": "es-MX" },
+    "US": { "language": "en", "voice_locale": "en-US" },
+    "GB": { "language": "en", "voice_locale": "en-GB" }
+  },
+  "translation": {
+    "supported_override_codes": ["en", "hi", "pt", "es", "de", "fr", "en-US", "hi-IN", "pt-BR", "es-MX", "en-NG"]
+  }
+}

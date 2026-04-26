@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "types": [
+    {
+      "id": "local_sme",
+      "label": "Local SMEs & family businesses",
+      "hiring_probability_label": "Medium",
+      "weightByCategory": { "craft": 1, "operations": 0.8, "business": 0.5, "care": 0.4, "digital": 0.3 },
+      "weightByInformality": { "low": 0.2, "mid": 0.6, "high": 1 },
+      "reasonTemplate": "Common first rung in {countryName}; practical skills often outweigh formal credentials."
+    },
+    {
+      "id": "repair_shops",
+      "label": "Independent repair & service shops",
+      "hiring_probability_label": "High",
+      "industryIds": ["construction", "manufacturing", "logistics"],
+      "weightByCategory": { "craft": 1, "digital": 0.4, "operations": 0.6 },
+      "weightByInformality": { "low": 0.3, "mid": 0.7, "high": 1 },
+      "reasonTemplate": "Low formal barrier; strong fit when troubleshooting and hands-on work show in your story."
+    },
+    {
+      "id": "service_providers",
+      "label": "Field & on-site service providers",
+      "hiring_probability_label": "Medium",
+      "industryIds": ["health", "logistics", "green"],
+      "weightByCategory": { "care": 0.9, "operations": 0.85, "craft": 0.7, "communication": 0.5 },
+      "weightByInformality": { "low": 0.4, "mid": 0.7, "high": 0.9 },
+      "reasonTemplate": "Matches dispatch-style and client-facing work common in {countryName} service markets."
+    },
+    {
+      "id": "startups",
+      "label": "Startups & product teams",
+      "hiring_probability_label": "Medium",
+      "industryIds": ["tech", "digital_services", "creative"],
+      "weightByCategory": { "digital": 1, "business": 0.75, "creative": 0.7, "communication": 0.6 },
+      "weightByInformality": { "low": 0.7, "mid": 0.8, "high": 0.5 },
+      "reasonTemplate": "Useful when building or shipping product-like outcomes is evidenced in the narrative."
+    },
+    {
+      "id": "gig_platforms",
+      "label": "Gig & platform marketplaces",
+      "hiring_probability_label": "High",
+      "weightByCategory": { "digital": 0.85, "creative": 0.7, "operations": 0.5, "craft": 0.45 },
+      "weightByInformality": { "low": 0.3, "mid": 0.6, "high": 1 },
+      "reasonTemplate": "Relevant in economies with high informality; supplements formal applications without replacing them."
+    },
+    {
+      "id": "ngos",
+      "label": "NGOs & community programs",
+      "hiring_probability_label": "Medium",
+      "weightByCategory": { "care": 1, "communication": 0.7, "business": 0.5 },
+      "weightByInformality": { "low": 0.3, "mid": 0.5, "high": 0.7 },
+      "reasonTemplate": "Aligns with community, outreach, and coordination skills typical of civic-adjacent roles."
+    }
+  ],
+  "companyTypeReasons": {
+    "fit_high": "Strong alignment between your skill mix and this employer class in the selected market.",
+    "fit_medium": "Reasonable fit; combine with a short credential or reference to strengthen credibility."
+  }
+}

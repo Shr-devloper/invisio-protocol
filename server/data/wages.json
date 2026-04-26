@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "wages": [
+    { "jobId": "j_fullstack", "US": { "min": 95000, "max": 165000, "median": 128000 }, "GB": { "min": 65000, "max": 110000, "median": 85000 }, "DE": { "min": 58000, "max": 98000, "median": 76000 }, "IN": { "min": 1200000, "max": 3600000, "median": 2200000 } },
+    { "jobId": "j_data", "US": { "min": 70000, "max": 120000, "median": 92000 }, "GB": { "min": 45000, "max": 75000, "median": 58000 }, "DE": { "min": 48000, "max": 82000, "median": 62000 }, "IN": { "min": 800000, "max": 2200000, "median": 1400000 } },
+    { "jobId": "j_nurse", "US": { "min": 70000, "max": 115000, "median": 88000 }, "GB": { "min": 32000, "max": 48000, "median": 41000 }, "DE": { "min": 42000, "max": 60000, "median": 51000 }, "IN": { "min": 400000, "max": 1200000, "median": 700000 } },
+    { "jobId": "j_pm", "US": { "min": 120000, "max": 200000, "median": 155000 }, "GB": { "min": 70000, "max": 120000, "median": 92000 }, "DE": { "min": 72000, "max": 115000, "median": 94000 }, "IN": { "min": 2400000, "max": 5200000, "median": 3600000 } },
+    { "jobId": "j_heat", "US": { "min": 52000, "max": 85000, "median": 66000 }, "GB": { "min": 35000, "max": 52000, "median": 43000 }, "DE": { "min": 40000, "max": 66000, "median": 52000 }, "IN": { "min": 500000, "max": 1200000, "median": 800000 } },
+    { "jobId": "j_support", "US": { "min": 45000, "max": 78000, "median": 58000 }, "GB": { "min": 30000, "max": 48000, "median": 38000 }, "DE": { "min": 36000, "max": 54000, "median": 44000 }, "IN": { "min": 450000, "max": 1100000, "median": 700000 } },
+    { "jobId": "j_sales", "US": { "min": 65000, "max": 150000, "median": 95000, "ote": true }, "GB": { "min": 45000, "max": 95000, "median": 65000, "ote": true }, "DE": { "min": 50000, "max": 110000, "median": 72000, "ote": true }, "IN": { "min": 800000, "max": 2800000, "median": 1600000, "ote": true } },
+    { "jobId": "j_designer", "US": { "min": 85000, "max": 150000, "median": 112000 }, "GB": { "min": 55000, "max": 90000, "median": 70000 }, "DE": { "min": 50000, "max": 88000, "median": 66000 }, "IN": { "min": 900000, "max": 2800000, "median": 1600000 } },
+    { "jobId": "j_logistics", "US": { "min": 48000, "max": 78000, "median": 61000 }, "GB": { "min": 32000, "max": 52000, "median": 41000 }, "DE": { "min": 36000, "max": 54000, "median": 44000 }, "IN": { "min": 500000, "max": 1100000, "median": 750000 } },
+    { "jobId": "j_social", "US": { "min": 42000, "max": 68000, "median": 53000 }, "GB": { "min": 28000, "max": 45000, "median": 36000 }, "DE": { "min": 34000, "max": 52000, "median": 42000 }, "IN": { "min": 400000, "max": 900000, "median": 600000 } }
+  ]
+}

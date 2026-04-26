@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "taxonomy": "ESCO-like",
+  "entries": [
+    { "id": "s_comm_1", "esco": "S4.1", "name": "Written communication", "category": "communication", "keywords": ["writing", "documentation", "email", "proposals", "briefs"] },
+    { "id": "s_comm_2", "esco": "S4.2", "name": "Verbal communication & facilitation", "category": "communication", "keywords": ["presentation", "meetings", "facilitation", "stakeholder"] },
+    { "id": "s_tech_1", "esco": "S6.1", "name": "Software development", "category": "digital", "keywords": ["coding", "programming", "javascript", "python", "react", "api", "backend", "frontend"] },
+    { "id": "s_tech_2", "esco": "S6.2", "name": "Data analysis", "category": "digital", "keywords": ["sql", "excel", "analytics", "bi", "visualization", "metrics"] },
+    { "id": "s_tech_3", "esco": "S6.3", "name": "IT operations & support", "category": "digital", "keywords": ["helpdesk", "troubleshoot", "networks", "sysadmin", "devops"] },
+    { "id": "s_tech_4", "esco": "S6.4", "name": "ML & AI literacy", "category": "digital", "keywords": ["machine learning", "llm", "automation", "ai", "prompting"] },
+    { "id": "s_craft_1", "esco": "S7.1", "name": "Skilled manual trades", "category": "craft", "keywords": ["welding", "carpentry", "electrical", "plumbing", "repair"] },
+    { "id": "s_craft_2", "esco": "S7.2", "name": "Equipment operation", "category": "craft", "keywords": ["forklift", "machinery", "operate equipment", "safety"] },
+    { "id": "s_care_1", "esco": "S5.1", "name": "Direct patient care", "category": "care", "keywords": ["nursing", "clinical", "triage", "vital signs"] },
+    { "id": "s_care_2", "esco": "S5.2", "name": "Community & social support", "category": "care", "keywords": ["social work", "counseling", "community", "youth work"] },
+    { "id": "s_biz_1", "esco": "S3.1", "name": "Project & program management", "category": "business", "keywords": ["project management", "agile", "scrum", "roadmap", "delivery"] },
+    { "id": "s_biz_2", "esco": "S3.2", "name": "Sales & business development", "category": "business", "keywords": ["sales", "revenue", "account management", "pipeline"] },
+    { "id": "s_ops_1", "esco": "S8.1", "name": "Process & quality", "category": "operations", "keywords": ["process", "lean", "quality", "six sigma", "operations"] },
+    { "id": "s_ops_2", "esco": "S8.2", "name": "Scheduling & dispatch", "category": "operations", "keywords": ["scheduling", "dispatch", "routing", "coordinating"] },
+    { "id": "s_admin_1", "esco": "S2.1", "name": "Administrative & clerical", "category": "admin", "keywords": ["data entry", "filing", "clerical", "invoicing"] },
+    { "id": "s_creative_1", "esco": "S1.1", "name": "Visual design", "category": "creative", "keywords": ["design", "figma", "illustration", "brand"] },
+    { "id": "s_mfg_1", "esco": "S9.1", "name": "Assembly line & repetitive tasks", "category": "manufacturing", "keywords": ["assembly", "repetition", "line work", "packing"] }
+  ]
+}

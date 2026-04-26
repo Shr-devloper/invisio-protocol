@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "map": {
+    "US": "USA",
+    "GB": "GBR",
+    "DE": "DEU",
+    "IN": "IND",
+    "BR": "BRA",
+    "MX": "MEX",
+    "NG": "NGA",
+    "KE": "KEN",
+    "UG": "UGA",
+    "GH": "GHA",
+    "ZA": "ZAF",
+    "EG": "EGY",
+    "PK": "PAK",
+    "BD": "BGD",
+    "ID": "IDN",
+    "PH": "PHL",
+    "VN": "VNM",
+    "CO": "COL",
+    "PE": "PER",
+    "TR": "TUR",
+    "JO": "JOR",
+    "ET": "ETH",
+    "TZ": "TZA",
+    "LK": "LKA"
+  }
+}

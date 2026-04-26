@@ -1,0 +1,17 @@
+{
+  "name": "invisio-protocol",
+  "private": true,
+  "version": "1.0.0",
+  "description": "INVISIO Protocol — full-stack monorepo",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,magenta \"npm run dev:server\" \"node scripts/wait-api.mjs && npm run dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "data:process": "npm --prefix server run data:process",
+    "data:process-all": "npm --prefix server run data:process-all"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

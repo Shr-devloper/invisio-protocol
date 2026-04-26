@@ -1,0 +1,36 @@
+{
+  "countries": [
+    {
+      "id": "US",
+      "name": "United States",
+      "currency": "USD",
+      "currencySymbol": "$",
+      "region": "North America",
+      "i18n": { "language": "en", "fallback_language": "en", "voice_locale": "en-US" }
+    },
+    {
+      "id": "GB",
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "currencySymbol": "£",
+      "region": "Europe & Central Asia",
+      "i18n": { "language": "en", "fallback_language": "en", "voice_locale": "en-GB" }
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "currency": "EUR",
+      "currencySymbol": "€",
+      "region": "Europe & Central Asia",
+      "i18n": { "language": "de", "fallback_language": "en", "voice_locale": "de-DE" }
+    },
+    {
+      "id": "IN",
+      "name": "India",
+      "currency": "INR",
+      "currencySymbol": "₹",
+      "region": "South Asia",
+      "i18n": { "language": "hi", "fallback_language": "en", "voice_locale": "hi-IN" }
+    }
+  ]
+}

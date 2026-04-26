@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "pathways": [
+    {
+      "id": "high_informal",
+      "priority": 4,
+      "when": { "min_informal": 0.45 },
+      "steps": [
+        "Map 5–10 local employers in your top industry cluster (SMEs, repair shops, cooperatives).",
+        "Prepare a one-page work sample list with dates, tools, and outcomes (photos allowed).",
+        "Request a short try-out day or paid trial task; ask for a written reference on completion.",
+        "Use local platforms and community WhatsApp/Signal groups vetted for your sector.",
+        "Follow up in 7 days; ask what evidence would change a yes to a contract."
+      ]
+    },
+    {
+      "id": "youth_neet",
+      "priority": 3,
+      "when": { "min_youth_neet": 0.25 },
+      "steps": [
+        "Anchor a 90-day plan: one credential, one public artifact, one referee.",
+        "Target programs aligned with {topIndustry} in {countryName} (public, NGO, or employer-run).",
+        "Pair with micro-internship or volunteer block that produces measurable output.",
+        "Track applications in a simple spreadsheet: role, contact, follow-up date."
+      ]
+    },
+    {
+      "id": "formal_lmi",
+      "priority": 2,
+      "when": { "max_informal": 0.45, "income_groups": ["High income", "Upper middle income"] },
+      "steps": [
+        "Tailor CV to the top 2 matched roles; mirror keywords from the dataset-backed titles.",
+        "Use employer portals; keep a PDF portfolio link with password if needed.",
+        "Prepare STAR stories tied to the skills the engine surfaced.",
+        "Schedule informational interviews in {topIndustry} (2–3 contacts)."
+      ]
+    },
+    {
+      "id": "default",
+      "priority": 0,
+      "when": {},
+      "steps": [
+        "Start with the highest-match industry card and pick 3 employers in that class (SMEs, platforms, or firms).",
+        "Show proof: mini-case studies, not adjectives; tie each to a skill the engine found.",
+        "Request feedback from one practitioner before mass applications.",
+        "Iterate weekly: one new contact, one portfolio upgrade, one follow-up."
+      ]
+    }
+  ]
+}

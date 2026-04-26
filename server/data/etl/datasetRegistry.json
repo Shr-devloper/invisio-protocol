@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "description": "Register raw datasets for processAllData.js. Add a row to extend the pipeline without changing core logic.",
+  "datasets": [
+    { "file": "WB_MPO_NYGDPMKTPCD.csv", "reader": "csv", "processor": "wb_data360" },
+    { "file": "WB_MPO_NECONGOVTKN.csv", "reader": "csv", "processor": "wb_data360" },
+    { "file": "WB_WDI_NE_CON_PCAP_PP_KD.csv", "reader": "csv", "processor": "wb_data360" },
+    { "file": "WB_WDI_PA_NUS_GDP_PLI.csv", "reader": "csv", "processor": "wb_data360" },
+    { "file": "WB_WDI_PA_NUS_PRVT_PLI.csv", "reader": "csv", "processor": "wb_data360" },
+    { "file": "GlobalFindexDatabase2025.csv", "reader": "csv", "processor": "findex_wide" },
+    { "file": "WB_MPO_ENTOTGHGEKT.csv", "reader": "csv", "processor": "skip", "note": "Environmental; not merged into country economics v1" },
+    { "file": "data-S4doK.csv", "reader": "csv", "processor": "skip", "note": "Global labour aggregates by year — not country keyed" }
+  ],
+  "excel": {
+    "globs": ["*.xlsx", "*.xls"],
+    "processor": "excel_generic",
+    "note": "Place country-keyed sheets in raw/; first column country name, header row 1. Merged when present."
+  }
+}

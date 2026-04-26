@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "factors": {
+    "bySkillId": {
+      "s_tech_1": { "baseAutomationScore": 28, "notes": "High augmentation; high-value creation remains" },
+      "s_tech_2": { "baseAutomationScore": 32, "notes": "Tooling automates rote; interpretation grows" },
+      "s_tech_3": { "baseAutomationScore": 45, "notes": "Routine tickets are scriptable" },
+      "s_tech_4": { "baseAutomationScore": 35, "notes": "Commodity tasks shift; system design endures" },
+      "s_comm_1": { "baseAutomationScore": 22, "notes": "Nuance and judgment-heavy" },
+      "s_comm_2": { "baseAutomationScore": 18, "notes": "Human trust & facilitation" },
+      "s_craft_1": { "baseAutomationScore": 40, "notes": "Robotics gains in structured environments" },
+      "s_craft_2": { "baseAutomationScore": 55, "notes": "Predictable operations automate faster" },
+      "s_care_1": { "baseAutomationScore": 15, "notes": "Physical presence & empathy" },
+      "s_care_2": { "baseAutomationScore": 20, "notes": "Regulated, relational work" },
+      "s_biz_1": { "baseAutomationScore": 25, "notes": "Coordination still human-led" },
+      "s_biz_2": { "baseAutomationScore": 30, "notes": "Relationship selling persists" },
+      "s_ops_1": { "baseAutomationScore": 38, "notes": "Analytics & workflow automation" },
+      "s_ops_2": { "baseAutomationScore": 50, "notes": "Routing optimizers improve" },
+      "s_admin_1": { "baseAutomationScore": 70, "notes": "Structured data tasks highly automatable" },
+      "s_creative_1": { "baseAutomationScore": 40, "notes": "Generative tools compress execution time" },
+      "s_mfg_1": { "baseAutomationScore": 78, "notes": "Structured physical repetition" }
+    },
+    "byCategory": {
+      "admin": 1.15,
+      "manufacturing": 1.1,
+      "craft": 1.05,
+      "operations": 1.0,
+      "digital": 0.9,
+      "business": 0.95,
+      "creative": 0.95,
+      "care": 0.85,
+      "communication": 0.88
+    }
+  }
+}
