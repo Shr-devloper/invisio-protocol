@@ -1,3 +1,8 @@
+/**
+ * Core HTTP surface for analysis: bilingual summarize, country catalog,
+ * full analyze pipeline (LLM extract → map → risk/opportunity/industry/career),
+ * and reframe (reuse extraction for a new country). Persists profiles on /analyze when Mongo is up.
+ */
 import { Router } from 'express';
 import mongoose from 'mongoose';
 import { Profile } from '../models/Profile.js';

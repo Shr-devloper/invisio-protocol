@@ -1,6 +1,8 @@
 /**
- * Unified ETL: CSV (csv-parser) + Excel (xlsx) → server/data/processed/countries.enriched.json
- * Run: npm run data:process-all
+ * Unified ETL: reads `server/data/raw` + `datasetRegistry.json`, normalizes World Bank / Findex-style
+ * tables, merges sector hints from `countries.json`, writes nested v2 enrichment and a flattened
+ * mirror for the API (`countries.enriched.json` under server and optionally repo `data/processed`).
+ * Run from repo root: `npm run data:process-all`
  */
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, createReadStream } from 'node:fs';
 import { dirname, join } from 'node:path';

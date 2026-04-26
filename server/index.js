@@ -1,3 +1,8 @@
+/**
+ * INVISIO API entrypoint: Express app, CORS, JSON body, health check,
+ * analyze + profile routes. Listens immediately; Mongo connects in the
+ * background so /health and static config stay available during DB startup.
+ */
 import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';

@@ -1,3 +1,7 @@
+/**
+ * Root npm script entry: runs the ESM pipeline in `server/scripts/processAllData.js`
+ * so `npm run data:process-all` works from the monorepo root on Windows/macOS/Linux.
+ */
 const { spawnSync } = require('child_process');
 const path = require('path');
 

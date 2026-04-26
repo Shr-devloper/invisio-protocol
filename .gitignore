@@ -1,7 +1,29 @@
+# Dependencies
 node_modules/
+
+# Secrets and local env (any depth)
+.env
+**/.env
+**/.env.local
+# Allow committed templates
+!**/.env.example
+
+# Logs and OS noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Builds
 dist/
 build/
-.env
-.env.local
-*.log
-.DS_Store
+**/dist/
+**/build/
+client/dist/
+
+# Raw ETL inputs (large / licensed sources — add locally; see README)
+server/data/raw/*
+!server/data/raw/.gitkeep
+
+# Optional: root mirror of processed output if you regenerate locally
+# data/processed/*.json

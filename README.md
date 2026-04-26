@@ -1,122 +1,141 @@
 # INVISIO Protocol
 
-Production-oriented monorepo: Express + MongoDB (Mongoose) backend, Vite + React + Tailwind frontend, Groq (OpenAI-compatible) for the skills LLM, and JSON datasets for taxonomy, jobs, wages, automation, and country configuration.
+**Tagline:** Context-aware career intelligence — map skills to opportunity, risk, and growth paths using structured data and LLM-assisted extraction.
 
-## Quick start (local)
+## Problem statement
 
-1. **Dependencies:** `npm run install:all` from the repo root.
-2. **MongoDB** — use **one** of these (you do **not** need Docker):
-   - **MongoDB Atlas (easiest, no install):** create a free cluster at [mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas), create a database user, allow your IP (or `0.0.0.0/0` for dev only), copy the **connection string**, and set it as **`MONGO_URI`** in `server/.env` (replace `<password>` with your user’s password).
-   - **MongoDB installed on Windows:** install [MongoDB Community Server](https://www.mongodb.com/try/download/community), start the service so something listens on **27017**, then set `MONGO_URI=mongodb://127.0.0.1:27017/invisio` in `server/.env`.
-   - **Docker (optional):** if `docker` works in your terminal, from the repo root run `docker compose up -d`, then use `MONGO_URI=mongodb://127.0.0.1:27017/invisio`. If you see *`docker` is not recognized*, install [Docker Desktop](https://www.docker.com/products/docker-desktop/) or skip Docker and use Atlas or a local install above.
-3. **Secrets:** set `GROQ_API_KEY` in `server/.env` for `/analyze`.
-4. **Run everything:** `npm run dev` — starts the API, **waits until `/health` responds**, then starts Vite. Open [http://localhost:5173](http://localhost:5173).
+Workers and students often describe experience in natural language, while hiring systems, taxonomies, and national labor markets speak in **structured skills**, **sectors**, and **macro context**. Without a bridge, people understate transferable skills, miss local demand signals, and see generic advice instead of **jurisdiction-aware** guidance.
 
-If the UI loads but **analyze** errors with 503, check [http://localhost:5050/health](http://localhost:5050/health) — `database` should be `connected` after Mongo is up.
+## Solution overview
 
-**Why you saw `ECONNREFUSED` in Vite:** the dev proxy forwards `/api` to **http://127.0.0.1:5050**. Nothing was listening (API not started, or it exited before `listen`). Use `npm run dev` from the root, or run `npm run dev:server` in one terminal before `npm run dev:client` in another.
+INVISIO ingests a short **user story**, uses a **Groq-hosted LLM** to extract structured skills against an internal taxonomy, then layers **country configuration**, **industry signals**, and optional **enriched economic / digital indicators** (from an ETL pipeline) to produce:
 
-## Prerequisites
+- Risk and resilience framing aligned to local context  
+- Matched **opportunities** and a **growth path**  
+- **Industry** and **career** guidance  
+- Bilingual summaries and a reframe flow for changing country without re-running extraction  
 
-- Node.js 18+
-- MongoDB (local or Atlas) — required for **`POST /analyze`** and **`GET /profile/:id`**
-- A [Groq](https://console.groq.com) API key
+Results can be **persisted** in MongoDB for profiles and demos.
 
-**Database not connected?** Check [http://localhost:5050/health](http://localhost:5050/health) — `database` should be `connected`. Fix **`MONGO_URI`**, start local Mongo, or use Atlas. The API still listens on port 5050 without Mongo, but **`POST /analyze`** returns **503** until the database is available.
+## Features
 
-## 1. Install dependencies
+- **Skill extraction & mapping** — LLM → taxonomy mapping with mapped / unmapped / AI buckets  
+- **Country-aware analysis** — income group, informality, sectors, currency, i18n hooks  
+- **Risk & opportunity engines** — deterministic scoring using profile + country + enriched metrics where available  
+- **Opportunity intelligence** — consolidated industry and pathway narrative  
+- **Reframe** — swap jurisdiction on an existing extraction (no second LLM call for “future-proof” AI block)  
+- **Unified data pipeline** — CSV/Excel → `countries.enriched.json` for real-data panels in the UI  
+- **Health & ops** — `/health` reports API + DB readiness  
 
-From the repo root (installs the root tooling plus `server/` and `client/`):
+## Tech stack
+
+| Layer | Technology |
+|--------|------------|
+| API | Node.js, Express, Mongoose |
+| Data | MongoDB; JSON datasets; optional processed enrichment |
+| AI | Groq (OpenAI-compatible API) |
+| Web | Vite, React, Tailwind |
+| Tooling | `concurrently`, ETL scripts (`csv-parser`, `xlsx`) |
+
+## Setup
+
+### Prerequisites
+
+- **Node.js 18+**  
+- **MongoDB** (local, Docker, or [Atlas](https://www.mongodb.com/cloud/atlas))  
+- **Groq API key** ([console.groq.com](https://console.groq.com))  
+
+### Install
+
+From the repository root:
 
 ```bash
 npm run install:all
 ```
 
-Or:
+### Environment
+
+1. Copy `server/.env.example` to `server/.env`.  
+2. Set `MONGO_URI` and `GROQ_API_KEY`.  
+3. Optionally set `GROQ_MODEL`, `PORT`, `CORS_ORIGIN`.  
+
+For the client, optional `client/.env` — see `client/.env.example` (`VITE_API_URL`, `VITE_DEV_PROXY_TARGET` if the API port changes).
+
+### Run (development)
+
+Single command (API starts first; Vite waits for `/health`):
 
 ```bash
-cd server && npm install
-cd ../client && npm install
-```
-
-**Note:** `install:all` also runs `npm install` at the root so the combined `dev` script is available.
-
-## 2. Environment
-
-Create `server/.env` (use `server/.env.example` as a template):
-
-- `MONGO_URI` — MongoDB connection string
-- `GROQ_API_KEY` — Groq API key (OpenAI-compatible base URL is configured in code: `https://api.groq.com/openai/v1`)
-- Optional: `GROQ_MODEL` (default: `llama-3.1-70b-versatile`). If your account exposes `llama3-70b-8192` or another slug, set it here
-- Optional: `PORT` (default `5050`), `CORS_ORIGIN` (default `http://localhost:5173`)
-
-Optionally create `client/.env`: `VITE_API_URL` (defaults to `/api` with the dev proxy). If the API uses a non-default port, set **`VITE_DEV_PROXY_TARGET=http://127.0.0.1:YOUR_PORT`** so the Vite proxy matches `server` `PORT`.
-
-## 3. Run
-
-The Vite dev server proxies `/api/*` to **http://127.0.0.1:5050** by default (`client/vite.config.js`).
-
-**One terminal — API + web (recommended from repo root)**
-
-`npm run dev` runs the API and waits until **`GET /health`** succeeds before starting Vite (see `scripts/wait-api.mjs`), so the proxy does not hit a dead port on startup.
-
-```bash
-npm install
 npm run dev
 ```
 
-**Or two terminals**
-
-```bash
-npm run dev:server
-```
-
-```bash
-npm run dev:client
-```
-
 - App: [http://localhost:5173](http://localhost:5173)  
-- API: [http://localhost:5050/health](http://localhost:5050/health)
+- API: [http://localhost:5050/health](http://localhost:5050/health)  
 
-The Vite config proxies `/api/*` to the Express server, so the client calls `/api/analyze` in development.
+Or run **server** and **client** in two terminals: `npm run dev:server` and `npm run dev:client`.
 
-## 4. Production build (client)
+### Data pipeline (optional)
+
+The repo ships with **processed** enrichment so the app runs without raw files. To **regenerate** `countries.enriched.json`:
+
+1. Place source CSV/XLSX files in `server/data/raw/` (see `server/data/etl/datasetRegistry.json` for expected series).  
+2. Run:
 
 ```bash
-cd client && npm run build && npm run preview
+npm run data:process-all
 ```
 
-Serve the `client/dist` output behind your CDN or static host, and set `VITE_API_URL` at build time to your public API origin (no `/api` prefix required if you point directly at the server; adjust `client/src/utils/api.js` or env as needed).
+Outputs: `server/data/processed/countries.enriched.json` (and a root mirror under `data/processed/` when the script writes it).
 
-## API
+### Production build (client)
 
-- `GET /health` — liveness
-- `GET /config/countries` — country metadata and macro fields from `server/data/countries.json`
-- `POST /reframe` — body: `{ "country": "ID", "extraction": { "mapped", "unmapped", "ai" }, "userStory"?, "profileId"? }` — same engine, new jurisdiction
-- `POST /analyze` — body: `{ "userStory": string, "country": "US" | "GB" | "DE" | "IN" }` — full pipeline + Mongo write
-- `GET /profile/:id` — saved profile
+```bash
+cd client && npm run build
+```
 
-## Data & configuration
+Serve `client/dist` behind your static host; point the client to your public API origin via build-time env as needed.
 
-- **`server/data/countries.json`** — **Authoritative** list of countries (name, region, World Bank–style `income_group`, informal & NEET rates, `gdp_per_capita`, `key_sectors`, currency, `laborEarningsIndex`, `wageKey`, `opportunityTypes`, automation, risk). **Add a new country** by appending an object; restart the API (or clear cache) to pick it up.
-- **`server/data/countryConfigDefaults.json`** — Shared label strings for demand/growth.
-- **Legacy `countryConfigs.json` removed** — all country logic merges from `countries.json` + defaults in `configContext.js`.
-- **`server/data/industries.json`** — Industry hiring signals and skill-category → industry boost matrix (replaceable with API later).
-- Other datasets: `skills.json`, `jobs.json`, `wages.json`, `automation.json`, `sectors.json`.
+## API (summary)
 
-Services load JSON at runtime (in-memory cache). `POST /reframe` recomputes risk, opportunities, industries, and career guidance for an existing extraction with a new `country` (no second LLM call for future-proof AI).
+| Method | Path | Purpose |
+|--------|------|---------|
+| GET | `/health` | Liveness + DB connection hint |
+| GET | `/config/countries` | Country catalog + enrichment fields for UI |
+| POST | `/analyze` | Full pipeline; persists profile when DB connected |
+| POST | `/reframe` | Same extraction, new country |
+| POST | `/summarize` | Bilingual summary from an existing result |
+| GET | `/profile/:id` | Load saved profile |
 
-## Project layout
+## Folder structure
 
-- `server/config` — database
-- `server/models` — Mongoose
-- `server/routes` — HTTP
-- `server/services` — `aiService`, `skillService`, `riskService`, `opportunityService` + `configContext`
-- `server/data` — JSON datasets
-- `client/src/pages` — Landing, input, processing, results, identity card
-- `client/src/components` — shared UI
-- `client/src/utils` — API client
+```text
+.
+├── client/                 # Vite + React frontend
+│   └── src/
+│       ├── components/     # Shared UI (e.g. country insights)
+│       ├── pages/          # Landing, input, results
+│       └── utils/          # API client
+├── server/
+│   ├── config/             # DB and country merge helpers
+│   ├── data/               # JSON datasets, ETL registry, raw/ (local only), processed/
+│   ├── models/             # Mongoose schemas
+│   ├── routes/             # Express routers (analyze, profile)
+│   ├── scripts/            # ETL: processData, processAllData
+│   ├── services/           # AI, skills, risk, opportunities, industries, career
+│   └── utils/              # Data mapping / normalization
+├── scripts/                # Root helpers (e.g. wait-api for dev)
+├── data/processed/         # Optional mirror of enriched countries JSON
+└── package.json            # Workspace scripts (dev, data:process-all)
+```
+
+## Future scope
+
+- Additional **official indicators** and time-series trends in the enrichment layer  
+- **API-sourced** industry and vacancy signals instead of static JSON where licensing allows  
+- Stronger **evaluation** harness for extraction quality and calibration per locale  
+- **Auth**, rate limits, and deployment recipes for shared demo environments  
+- Expanded **accessibility** and offline-first UX for low-bandwidth regions  
 
 ## License
 
-Proprietary / your org — adjust as needed.
+Specify your license here (e.g. MIT) or keep internal-only terms if this is a private portfolio copy.
